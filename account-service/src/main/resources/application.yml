@@ -1,0 +1,5 @@
+server: { port: 8081 }
+spring:
+ application: { name: account-service }
+ datasource: { url: jdbc:mysql://localhost:3306/banking_accounts?createDatabaseIfNotExist=true, username: banking, password: banking }
+ jpa: { hibernate: { ddl-auto: update }, show-sql: true, properties: { hibernate: { format_sql: true } } }
