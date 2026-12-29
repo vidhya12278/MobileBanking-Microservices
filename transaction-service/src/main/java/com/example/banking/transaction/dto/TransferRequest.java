@@ -1,6 +1,8 @@
+
 package com.example.banking.transaction.dto;
 
 import jakarta.validation.constraints.*;
+
 import java.math.BigDecimal;
 
 public record TransferRequest(
